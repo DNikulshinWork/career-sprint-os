@@ -7,6 +7,7 @@ import { JobPipeline } from './components/JobPipeline';
 import { InterviewPrep } from './components/InterviewPrep';
 import { FinanceCalculator } from './components/FinanceCalculator';
 import { MentorConsultation } from './components/MentorConsultation';
+import { RealityCheck } from './components/RealityCheck';
 import { GoogleDriveSyncModal } from './components/GoogleDriveSyncModal';
 import { initialSprints } from './data/sprintsData';
 import { Sprint, SprintTask, JobApplication } from './types';
@@ -264,6 +265,8 @@ export default function App() {
         {activeTab === 'finance' && <FinanceCalculator />}
 
         {activeTab === 'mentor' && <MentorConsultation />}
+
+        {activeTab === 'reality' && <RealityCheck />}
       </main>
 
       {/* Google Drive Cloud Sync Modal */}
