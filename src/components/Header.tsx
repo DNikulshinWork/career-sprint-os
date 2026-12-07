@@ -7,6 +7,7 @@ import {
   BrainCircuit, 
   Calculator, 
   MessageSquareCode,
+  ShieldCheck,
   Github,
   Globe,
   Send as TelegramIcon,
@@ -38,6 +39,7 @@ export const Header: React.FC<HeaderProps> = ({
     { id: 'interview', label: 'Техинтервью & Хард-скиллы', icon: BrainCircuit },
     { id: 'finance', label: 'Калькулятор Дохода', icon: Calculator },
     { id: 'mentor', label: 'Советы Ментора', icon: MessageSquareCode },
+    { id: 'reality', label: 'Факты и трек B', icon: ShieldCheck },
   ];
 
   return (

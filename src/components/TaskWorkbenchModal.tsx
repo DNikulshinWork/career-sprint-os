@@ -222,7 +222,7 @@ flowchart TD
 
       case 'readme_docbrain': {
         const docbrainReadme = `# DocBrain — Enterprise RAG Knowledge Platform 🧠
-Production-ready RAG Pipeline with FastAPI, pgvector, LangChain & Hybrid Search
+Production-ready RAG Pipeline with FastAPI, pgvector, OpenRouter & Hybrid Search
 
 ## 🔍 Архитектурный конвейер
 \`\`\`mermaid
